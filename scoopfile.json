@@ -1,0 +1,357 @@
+{
+    "buckets": [
+        {
+            "Name": "main",
+            "Source": "https://github.com/ScoopInstaller/Main",
+            "Updated": "2026-12-17T15:25:37+07:00",
+            "Manifests": 1757
+        },
+        {
+            "Name": "extras",
+            "Source": "https://github.com/ScoopInstaller/Extras",
+            "Updated": "2026-12-17T15:25:20+07:00",
+            "Manifests": 2484
+        },
+        {
+            "Name": "versions",
+            "Source": "https://github.com/ScoopInstaller/Versions",
+            "Updated": "2026-12-17T13:08:20+07:00",
+            "Manifests": 651
+        },
+        {
+            "Name": "nerd-fonts",
+            "Source": "https://github.com/matthewjberger/scoop-nerd-fonts",
+            "Updated": "2026-11-27T06:37:52+07:00",
+            "Manifests": 367
+        },
+        {
+            "Name": "java",
+            "Source": "https://github.com/ScoopInstaller/Java",
+            "Updated": "2026-12-17T12:55:00+07:00",
+            "Manifests": 338
+        },
+        {
+            "Name": "scoop-manager",
+            "Source": "https://github.com/Petruk-code/Scoop-bucket",
+            "Updated": "2026-11-30T19:06:49+07:00",
+            "Manifests": 0
+        }
+    ],
+    "apps": [
+        {
+            "Name": "7zip",
+            "Version": "26.06",
+            "Source": "main",
+            "Updated": "2026-11-25T19:06:31.2757501+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "bat",
+            "Version": "0.26.1",
+            "Source": "main",
+            "Updated": "2026-11-25T19:29:57.465354+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "bottom",
+            "Version": "0.15.0",
+            "Source": "main",
+            "Updated": "2026-11-25T19:30:19.7638109+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "bun",
+            "Version": "1.4.5",
+            "Source": "main",
+            "Updated": "2026-11-25T19:31:41.0380585+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "cacert",
+            "Version": "2026-11-05",
+            "Source": "main",
+            "Updated": "2026-11-25T19:19:42.7424685+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "composer",
+            "Version": "2.11.3",
+            "Source": "main",
+            "Updated": "2026-11-25T23:55:50.5056444+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "coreutils",
+            "Version": "5.97.3",
+            "Source": "main",
+            "Updated": "2026-11-25T19:18:53.1913325+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "curl",
+            "Version": "8.23.0_10",
+            "Source": "main",
+            "Updated": "2026-11-25T19:19:42.5393316+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "dotnet10-sdk",
+            "Version": "10.0.404",
+            "Source": "versions",
+            "Updated": "2026-11-25T19:37:09.1731027+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "eza",
+            "Version": "0.23.5",
+            "Source": "main",
+            "Updated": "2026-11-25T19:30:00.2256572+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "fd",
+            "Version": "10.5.2",
+            "Source": "main",
+            "Updated": "2026-11-25T19:29:54.9318262+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "fnm",
+            "Version": "1.39.0",
+            "Source": "main",
+            "Updated": "2026-11-25T19:30:37.703734+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "fzf",
+            "Version": "0.75.0",
+            "Source": "main",
+            "Updated": "2026-11-25T19:30:02.8789395+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "gawk",
+            "Version": "5.4.2",
+            "Source": "main",
+            "Updated": "2026-11-25T19:19:38.7586907+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "gh",
+            "Version": "2.106.0",
+            "Source": "main",
+            "Updated": "2026-11-30T09:53:37.702199+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "git",
+            "Version": "2.56.1",
+            "Source": "main",
+            "Updated": "2026-11-25T19:07:04.5456941+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "grep",
+            "Version": "3.11",
+            "Source": "main",
+            "Updated": "2026-11-25T19:18:54.9361029+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "Hack-NF",
+            "Version": "3.5.1",
+            "Source": "nerd-fonts",
+            "Updated": "2026-11-25T19:12:53.1548244+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "JetBrainsMono-NF",
+            "Version": "3.5.1",
+            "Source": "nerd-fonts",
+            "Updated": "2026-11-25T19:15:27.4218474+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "less",
+            "Version": "710",
+            "Source": "main",
+            "Updated": "2026-11-25T19:23:10.85435+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "mysql",
+            "Version": "26.10.0.1",
+            "Source": "main",
+            "Updated": "2026-11-29T00:15:40.916446+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "neovim",
+            "Version": "0.12.6",
+            "Source": "main",
+            "Updated": "2026-11-25T19:30:17.589097+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "obsidian",
+            "Version": "1.15.1",
+            "Source": "extras",
+            "Updated": "2026-12-01T12:19:47.1498916+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "omnisharp",
+            "Version": "2.0.0",
+            "Source": "main",
+            "Updated": "2026-11-26T00:24:33.4207252+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "php",
+            "Version": "8.6.0",
+            "Source": "main",
+            "Updated": "2026-11-25T23:54:52.5865815+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "php82",
+            "Version": "8.2.36",
+            "Source": "versions",
+            "Updated": "2026-11-25T23:55:08.0003347+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "php83",
+            "Version": "8.3.37",
+            "Source": "versions",
+            "Updated": "2026-11-25T23:55:20.2994873+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "php84",
+            "Version": "8.4.28",
+            "Source": "versions",
+            "Updated": "2026-11-29T14:21:09.0014929+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "pnpm",
+            "Version": "12.23.0",
+            "Source": "main",
+            "Updated": "2026-11-25T19:30:54.0192459+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "postgresql",
+            "Version": "19.0-2",
+            "Source": "main",
+            "Updated": "2026-11-25T19:39:25.4933206+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "ripgrep",
+            "Version": "16.0.0",
+            "Source": "main",
+            "Updated": "2026-11-25T19:29:53.6111667+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "rust",
+            "Version": "1.100.1",
+            "Source": "main",
+            "Updated": "2026-12-17T16:00:46.8884283+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "rustup",
+            "Version": "1.29.3",
+            "Source": "main",
+            "Updated": "2026-11-25T19:33:28.9246877+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "scoop-manager",
+            "Version": "0.1.4",
+            "Source": "scoop-manager",
+            "Updated": "2026-12-01T09:46:36.9653707+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "sed",
+            "Version": "4.9",
+            "Source": "main",
+            "Updated": "2026-11-25T19:18:57.311553+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "starship",
+            "Version": "1.27.0",
+            "Source": "main",
+            "Updated": "2026-11-25T19:30:06.3422622+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "sudo",
+            "Version": "0.2020.01.26",
+            "Source": "main",
+            "Updated": "2026-11-25T19:23:40.3946628+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "temurin17-jdk",
+            "Version": "17.0.21-100000002",
+            "Source": "java",
+            "Updated": "2026-12-02T17:59:22.7093402+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "touch",
+            "Version": "0.2018.07.25",
+            "Source": "main",
+            "Updated": "2026-11-25T19:23:04.5466884+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "tree-sitter",
+            "Version": "0.27.2",
+            "Source": "main",
+            "Updated": "2026-11-26T00:07:24.3954765+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "uv",
+            "Version": "0.13.10",
+            "Source": "main",
+            "Updated": "2026-11-25T20:05:33.5554213+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "wget",
+            "Version": "1.25.0",
+            "Source": "main",
+            "Updated": "2026-11-25T19:23:03.8588248+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "which",
+            "Version": "2.20",
+            "Source": "main",
+            "Updated": "2026-11-25T19:23:39.8999094+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "zig",
+            "Version": "0.17.1",
+            "Source": "main",
+            "Updated": "2026-11-25T23:53:57.7111633+07:00",
+            "Info": ""
+        },
+        {
+            "Name": "zoxide",
+            "Version": "0.10.0",
+            "Source": "main",
+            "Updated": "2026-11-25T19:30:04.0615528+07:00",
+            "Info": ""
+        }
+    ]
+}

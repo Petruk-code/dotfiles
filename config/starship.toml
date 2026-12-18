@@ -1,0 +1,121 @@
+# Skema Warna: Catppuccin Mocha
+palette = "catppuccin_mocha"
+
+# Format baris utama (2 baris agar luas saat mengetik perintah panjang)
+format = """
+[╭─](surface2)$os$directory$git_branch$git_status$fill$nodejs$bun$rust$dotnet$python$cmd_duration
+[╰─](surface2)$character"""
+
+# Garis penghubung otomatis antara info kiri dan kanan
+[fill]
+symbol = " "
+
+[os]
+disabled = false
+style = "bold blue"
+format = "[$symbol ]($style)"
+
+[os.symbols]
+Windows = ""
+
+[directory]
+style = "bold lavender"
+format = "[$path]($style)[$read_only]($read_only_style) "
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = "   "
+read_only_style = "red"
+
+[directory.substitutions]
+"Documents" = "   Docs"
+"Downloads" = " Downloads"
+"Projects" = "   Projects"
+
+[git_branch]
+symbol = " "
+style = "bold mauve"
+format = "on [$symbol$branch]($style) "
+
+[git_status]
+style = "bold red"
+format = '([\[$all_status$ahead_behind\]]($style) )'
+conflicted = "⚡"
+ahead = "⇡${count}"
+behind = "⇣${count}"
+diverged = "⇕⇡${ahead_count}⇣${behind_count}"
+untracked = "?${count}"
+stashed = "📦"
+modified = "!${count}"
+staged = "+${count}"
+renamed = "»${count}"
+deleted = "✘${count}"
+
+# --- Integrasi Tech Stack Anda ---
+
+[nodejs]
+symbol = " "
+style = "bold green"
+format = "[$symbol($version )]($style)"
+detect_files = ["package.json", ".node-version", ".nvmrc"]
+
+[bun]
+symbol = " "
+style = "bold peach"
+format = "[$symbol($version )]($style)"
+detect_files = ["bun.lockb", "bun.lock", "bunfig.toml"]
+
+[rust]
+symbol = " "
+style = "bold maroon"
+format = "[$symbol($version )]($style)"
+
+[dotnet]
+symbol = " "
+style = "bold sapphire"
+format = "[$symbol($version )]($style)"
+heuristic = false
+
+[python]
+symbol = " "
+style = "bold yellow"
+format = '[${symbol}${pyenv_prefix}(${version} )(\($virtualenv\) )]($style)'
+# Otomatis mendeteksi folder .venv yang Anda aktifkan lewat fungsi 'activate'
+
+[cmd_duration]
+min_time = 1000
+style = "bold subtext1"
+format = "   [$duration]($style) "
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
+vimcmd_symbol = "[❮](bold sapphire)"
+
+# --- Definisi Palet Warna ---
+[palettes.catppuccin_mocha]
+rosewater = "#f5e0dc"
+flamingo = "#f2cdcd"
+pink = "#f5c2e7"
+mauve = "#cba6f7"
+red = "#f38ba8"
+maroon = "#eba0ac"
+peach = "#fab387"
+yellow = "#f9e2af"
+green = "#a6e3a1"
+teal = "#94e2d5"
+sky = "#89dceb"
+sapphire = "#74c7ec"
+blue = "#89b4fa"
+lavender = "#b4befe"
+text = "#cdd6f4"
+subtext1 = "#bac2de"
+subtext0 = "#a6adc8"
+overlay2 = "#9399b2"
+overlay1 = "#7f849c"
+overlay0 = "#6c7086"
+surface2 = "#585b70"
+surface1 = "#45475a"
+surface0 = "#313244"
+base = "#1e1e2e"
+mantle = "#181825"
+crust = "#11111b"
